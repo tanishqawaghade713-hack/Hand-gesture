@@ -1,5 +1,5 @@
 # Hand-gesture
-This is an AI generated code for learning purpose
+This is an AI generated code using prompts for learning purpose
 
 ```python
 import os

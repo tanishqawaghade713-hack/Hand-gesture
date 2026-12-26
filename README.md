@@ -1,7 +1,7 @@
 # Hand-gesture
 This is an AI generated code for learning purpose
 
-'''python
+```python
 import os
 import urllib.request
 import cv2
@@ -239,4 +239,4 @@ while True:
 
 cap.release()
 cv2.destroyAllWindows()
-'''
+```
